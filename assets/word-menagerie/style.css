@@ -633,3 +633,16 @@
     visibility: visible;
   }
 }
+
+/* Match both hero pills, including when the action row wraps on phones. */
+.hero-actions .soon,
+.hero-actions .pill {
+  min-height: 50px;
+  padding-block: 14px;
+  border: 1px solid transparent;
+  line-height: 1.5;
+}
+
+.hero-actions .soon {
+  border-color: var(--line);
+}

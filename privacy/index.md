@@ -8,7 +8,7 @@ permalink: /privacy/
 
 Publisher: Steven Noble
 
-Last updated: November 12, 2026
+Last updated: December 16, 2026
 
 Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
@@ -19,6 +19,10 @@ This policy describes how Word Menagerie handles information in its current vers
 Word Menagerie stores solo game progress, saved games, statistics, earned stickers, and daily play and hint allowances on your device. The app uses bundled word lists and puzzle collections to run solo games. It does not require a separate Word Menagerie account.
 
 Your device and Apple backup settings may affect whether local app data is included in backups. If you opt in to gameplay analytics in a build that offers it, the app shares the activity described below.
+
+## Optional daily reminders
+
+Daily challenge reminders are off by default. If you enable them, the app asks for notification permission and schedules reminders locally at your chosen time. Reminder preferences are stored on your device; this feature does not send a notification token or reminder data to a developer server. You can turn reminders off in Settings.
 
 ## Game Center and multiplayer
 
@@ -44,7 +48,9 @@ Word Menagerie is ad-free. Apple may process App Store, Game Center, and diagnos
 
 In builds that offer gameplay analytics, sharing is off by default. After your first completed game, the app may ask if you want to share analytics with Google Analytics for Firebase to help improve Word Menagerie. Your choice does not affect access to games or the price of the unlock.
 
-If you choose **Share analytics** in the prompt, the app sends one summary of the game you just finished. The summary reports which game you played, its mode, and the outcome. Choosing **Don’t share** discards the summary. Turning sharing on later in Settings enables sharing for future activity.
+If you choose **Share analytics** in the first-game prompt, the app sends one summary of the game you just finished. The summary reports which game you played, its mode, and the outcome. Choosing **Don’t share** discards the summary. Turning sharing on later in Settings enables sharing for future activity.
+
+If you decline or later turn sharing off, the app may offer one optional reminder after ten more completed games. Accepting the reminder enables sharing for future activity without sending summaries of earlier games. Declining the reminder ends the prompts.
 
 With sharing on, the app reports activity such as starting or finishing games, using hints, earning stickers, and viewing or completing the Full Game Unlock purchase. Google Analytics for Firebase uses an app installation identifier and may receive app and device information and automatic usage events. The app’s analytics events do not include your name, email address, words you enter, Game Center identifiers, purchase receipts, or payment details. Word Menagerie uses gameplay analytics to improve the app and does not use it for advertising or cross-app tracking.
 

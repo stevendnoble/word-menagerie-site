@@ -7,7 +7,7 @@ permalink: /disclosures/
 # Disclosures & Credits
 
 Publisher: Steven Noble  
-Last updated: November 12, 2026\
+Last updated: December 16, 2026\
 Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
 ## Availability
@@ -19,7 +19,7 @@ Word Menagerie is being prepared for its iPhone launch. The landing page will li
 - **Today’s daily challenges are free.** Modes with solo play limits include **five free plays per game per day**.
 - **Five free hints per day** are shared across all games.
 - Free allowances refresh at local midnight and do not accumulate.
-- In modes with solo play limits, a play starts when a new puzzle or run begins. A multi-round Last Letter Standing or ten-day Word Market run uses one play; internal rounds do not use additional plays.
+- In modes with solo play limits, a play starts when a new puzzle or run begins. A multi-round Last Letter Standing run uses one play; internal rounds do not use additional plays. One 60-second Word Market Solo run uses one play.
 - Continuing a saved unfinished game and restarting the same unfinished puzzle do not use another play. Replaying a completed puzzle or replacing a run with new content uses a play.
 - Letter Duel’s standalone Solo mode does not preserve unfinished rounds. You can return to daily challenges you’ve already started.
 - Allowances are stored locally and are separate on each device. Reinstalling the app or changing the device calendar may reset local allowances. Reset all game data does not replenish them.
@@ -27,7 +27,7 @@ Word Menagerie is being prepared for its iPhone launch. The landing page will li
 
 ## The permanent full-game unlock
 
-The planned US price is **$4.99 as a one-time, non-consumable in-app purchase**, not a subscription. It provides unlimited plays in modes with solo play limits, unlimited hints, and access to past daily challenges across six games. Local prices may vary by storefront; the app shows Apple’s price before you confirm.
+The planned US price is **$4.99 as a one-time, non-consumable in-app purchase**, not a subscription. It provides unlimited plays in modes with solo play limits, unlimited hints, and access to past daily challenges across seven games. Local prices may vary by storefront; the app shows Apple’s price before you confirm.
 
 Apple processes payment. Open **Purchase → Restore purchases** using the Apple Account that obtained the unlock to recover eligible ownership. Purchase access depends on verified StoreKit ownership and may be removed following a refund or revocation. Refund requests are handled through Apple.
 
@@ -37,9 +37,9 @@ Offer codes use Apple’s redemption flow. Eligibility and redemption deadlines 
 
 Word Menagerie is ad-free. Rewarded ads are deferred.
 
-In builds that offer gameplay analytics, sharing is off by default. If you choose **Share analytics** after your first game, Word Menagerie sends a one-time summary of the game, mode, and outcome to Google Analytics for Firebase and enables sharing for future gameplay activity. If you choose **Don’t share**, the summary is discarded. You can turn sharing off anytime under **Settings → Share gameplay analytics**. Your choice does not affect free or paid access.
+In builds that offer gameplay analytics, sharing is off by default. If you choose **Share analytics** after your first game, Word Menagerie sends a one-time summary of the game, mode, and outcome to Google Analytics for Firebase and enables sharing for future gameplay activity. If you choose **Don’t share**, the summary is discarded. After declining or turning sharing off, you may receive one optional reminder after ten more completed games. Accepting that reminder enables future sharing without sending summaries of earlier games. Declining it ends the prompts. You can turn sharing off anytime under **Settings → Share gameplay analytics**. Your choice does not affect free or paid access.
 
-[Read the privacy policy](/word-menagerie/privacy/#advertising-and-analytics) for details about analytics data and deletion requests.
+[Read the privacy policy](/privacy/#advertising-and-analytics) for details about analytics data and deletion requests.
 
 ## Word lists and game rules
 
