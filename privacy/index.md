@@ -52,15 +52,27 @@ If you choose **Share analytics** in the first-game prompt, the app sends one su
 
 If you decline or later turn sharing off, the app may offer one optional reminder after ten more completed games. Accepting the reminder enables sharing for future activity without sending summaries of earlier games. Declining the reminder ends the prompts.
 
-With sharing on, the app reports activity such as starting or finishing games, using hints, earning stickers, and viewing or completing the Full Game Unlock purchase. Google Analytics for Firebase uses an app installation identifier and may receive app and device information and automatic usage events. The app’s analytics events do not include your name, email address, words you enter, Game Center identifiers, purchase receipts, or payment details. Word Menagerie uses gameplay analytics to improve the app and does not use it for advertising or cross-app tracking.
+With sharing on, the app reports activity such as starting or finishing games, using hints, earning stickers, and viewing or completing the Full Game Unlock purchase. Google Analytics for Firebase uses a random app-installation identifier and receives basic app and device information and automatic usage events. Google also derives general location from masked IP addresses and measures purchase events through Apple StoreKit, which may include the product identifier, name, and price. The app does not request access to precise location. Its authored analytics events do not include your name, email address, words you enter, Game Center identifiers, purchase receipts, or payment details. A random installation identifier can associate activity from the same installation; this data is not fully anonymous. Word Menagerie uses gameplay analytics to improve the app and does not use it for advertising or cross-app tracking.
 
 To stop sharing, open **Settings → Share gameplay analytics** in Word Menagerie and turn it off. This stops further collection and clears Firebase analytics data stored on your device. Data already sent is subject to the analytics service’s retention settings. Use the contact address above to ask about analytics data or request deletion.
 
+## Analytics deletion requests
+
+Deleting analytics already sent to Google requires the analytics installation IDs associated with those records. Steven Noble cannot identify your analytics records from your email address or Game Center identity alone. Google's processing takes time, and reports based on previously aggregated data may remain. Requests for one installation do not automatically cover other devices or earlier installation IDs.
+
+A planned app update will add **Settings → Request analytics data deletion**. In versions with this option, turning sharing off keeps previous analytics IDs locally before resetting Firebase, so they can be included in a later request. Preparing a request turns sharing off and lets you review and send an email or copy the request into your preferred email service. It does not send anything automatically or call Google's deletion API. Steven Noble uses the supplied IDs to request deletion of the associated user-level analytics data. Keep a copy until support confirms the request has been handled.
+
+The current version does not offer this Settings option or retain previous analytics IDs when sharing is turned off. IDs already reset by older versions, or lost after deleting the app, may no longer be available. The planned update cannot recover those IDs. Contact support to discuss what information is available for your request.
+
 ## Your choices and deletion
 
-The Reset all game data action clears local gameplay progress, saved games, statistics, and stickers. It does not replenish daily allowances, erase App Store purchases, or delete Game Center matches. Deleting the app removes its local storage from that installation; backups and information held by Apple are subject to Apple's settings and retention practices.
+The **Reset game data** action clears local gameplay progress, saved games, statistics, and stickers. It does not replenish daily allowances, erase App Store purchases, remove Game Center matches, or delete analytics already sent to Google. Versions that retain analytics deletion IDs keep those IDs after a local game reset so you can still prepare a request. Deleting the app removes its local storage from that installation; backups and information held by Apple are subject to Apple's settings and retention practices.
 
-You can manage purchases, refund requests, Game Center information, and device backups using Apple's services. To ask about information supplied directly to Steven Noble, including support messages, use the contact address above. Applicable privacy rights depend on where you live and the information involved.
+Apple operates Game Center and the App Store. Steven Noble can help explain the app's features and available Apple controls, but cannot erase Apple's account or financial records or other players' copies of shared matches. Where Apple's match-management features permit removal, it concerns the signed-in player's match data and does not erase other participants' records. Word Menagerie's hide-match action only hides its local inbox entry.
+
+Apple may retain purchase records for legal and financial-reporting requirements. Deleting or resetting app data does not cancel, refund, or remove a purchase. Use [Apple's refund service](https://reportaproblem.apple.com/) for refund requests and [Apple's privacy services](https://privacy.apple.com/) for requests about data Apple controls. Analytics about an unlock purchase can be requested for deletion separately from Apple's purchase record.
+
+You can manage Game Center information and device backups using Apple's services. To ask about information supplied directly to Steven Noble, including support messages, use the contact address above. Applicable privacy rights depend on where you live and the information involved.
 
 ## This website
 
