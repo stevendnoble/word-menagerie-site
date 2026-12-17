@@ -10,7 +10,7 @@ Publisher: Steven Noble
 
 Last updated: December 16, 2026
 
-Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
+Contact: [stevendananoble@gmail.com](mailto:stevendananoble@gmail.com)
 
 This policy describes how Word Menagerie handles information in its current version, which includes solo games, Game Center multiplayer, and an optional permanent full-game unlock. The current version does not include advertising.
 
@@ -60,9 +60,9 @@ To stop sharing, open **Settings → Share gameplay analytics** in Word Menageri
 
 Deleting analytics already sent to Google requires the analytics installation IDs associated with those records. Steven Noble cannot identify your analytics records from your email address or Game Center identity alone. Google's processing takes time, and reports based on previously aggregated data may remain. Requests for one installation do not automatically cover other devices or earlier installation IDs.
 
-A planned app update will add **Settings → Request analytics data deletion**. In versions with this option, turning sharing off keeps previous analytics IDs locally before resetting Firebase, so they can be included in a later request. Preparing a request turns sharing off and lets you review and send an email or copy the request into your preferred email service. It does not send anything automatically or call Google's deletion API. Steven Noble uses the supplied IDs to request deletion of the associated user-level analytics data. Keep a copy until support confirms the request has been handled.
+Versions with **Settings → Request analytics data deletion** retain the IDs needed to prepare a request. In these versions, turning sharing off keeps previous analytics IDs locally before resetting Firebase, so they can be included in a later request. Preparing a request turns sharing off. In version 1.0 (17) and later, copy the request and open the [support page](/support/#analytics-deletion) for the current contact method and sending instructions. Earlier versions with this option may offer an email request directly. It does not send anything automatically or call Google's deletion API. Steven Noble uses the supplied IDs to request deletion of the associated user-level analytics data. Keep a copy until support confirms the request has been handled.
 
-The current version does not offer this Settings option or retain previous analytics IDs when sharing is turned off. IDs already reset by older versions, or lost after deleting the app, may no longer be available. The planned update cannot recover those IDs. Contact support to discuss what information is available for your request.
+Versions without this Settings option do not retain previous analytics IDs when sharing is turned off. IDs already reset by older versions, or lost after deleting the app, may no longer be available. Newer versions cannot recover those IDs. Contact support to discuss what information is available for your request.
 
 ## Your choices and deletion
 
