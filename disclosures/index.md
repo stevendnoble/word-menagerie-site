@@ -8,7 +8,7 @@ permalink: /disclosures/
 
 Publisher: Steven Noble  
 Last updated: December 16, 2026\
-Contact: [stevendananoble@gmail.com](mailto:stevendananoble@gmail.com)
+Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
 ## Availability
 

@@ -6,7 +6,7 @@ permalink: /support/
 ---
 # A little help.
 
-For questions, feedback, or help with Word Menagerie, email [stevendananoble@gmail.com](mailto:stevendananoble@gmail.com).
+For questions, feedback, or help with Word Menagerie, email [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com).
 
 Include the app version shown at the bottom of Settings and a short description of the issue. Screenshots can help. Please do not send passwords, payment details, or other unnecessary sensitive information.
 
@@ -17,7 +17,7 @@ In **Word Menagerie 1.0 (17) or later**:
 1. Open **Settings → Request analytics data deletion**.
 2. Choose **Prepare deletion request**. This turns gameplay analytics sharing off and retains available installation IDs on your device.
 3. Choose **Copy request**, then return to this page.
-4. Email [stevendananoble@gmail.com](mailto:stevendananoble@gmail.com?subject=Word%20Menagerie%20analytics%20deletion%20request) with the subject **Word Menagerie analytics deletion request**, and paste the complete copied request into your message, including the analytics scope and installation IDs.
+4. Email [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com?subject=Word%20Menagerie%20analytics%20deletion%20request) with the subject **Word Menagerie analytics deletion request**, and paste the complete copied request into your message, including the analytics scope and installation IDs.
 
 Preparing or copying a request does not send it or delete anything from Google's servers. After receiving your request, Steven Noble uses the supplied IDs to request deletion of the associated user-level analytics data. Google's processing takes time, and previously aggregated reports may remain. Keep a copy until support confirms your request has been handled.
 

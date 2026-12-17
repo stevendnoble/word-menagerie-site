@@ -8,9 +8,9 @@ permalink: /privacy/
 
 Publisher: Steven Noble
 
-Last updated: December 16, 2026
+Last updated: December 17, 2026
 
-Contact: [stevendananoble@gmail.com](mailto:stevendananoble@gmail.com)
+Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
 This policy describes how Word Menagerie handles information in its current version, which includes solo games, Game Center multiplayer, and an optional permanent full-game unlock. The current version does not include advertising.
 
