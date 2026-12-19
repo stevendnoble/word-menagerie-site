@@ -7,12 +7,12 @@ permalink: /disclosures/
 # Disclosures & Credits
 
 Publisher: Steven Noble  
-Last updated: December 16, 2026\
+Last updated: December 19, 2026\
 Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
 ## Availability
 
-Word Menagerie is being prepared for its iPhone launch. The landing page will link to its App Store listing when available. The descriptions below reflect the current implementation and planned launch pricing. Apple’s in-app purchase screen displays the applicable local price before purchase.
+Word Menagerie is available now for iPhone on the [App Store]({{ site.app_store_url }}). It requires iOS 17.0 or later and is free to download, with an optional one-time Full Game Unlock. Availability varies by country or region. Apple’s in-app purchase screen displays the applicable local price before purchase.
 
 ## Free plays and hints
 
@@ -27,11 +27,11 @@ Word Menagerie is being prepared for its iPhone launch. The landing page will li
 
 ## The permanent full-game unlock
 
-The planned US price is **$4.99 as a one-time, non-consumable in-app purchase**, not a subscription. It provides unlimited plays in modes with solo play limits, unlimited hints, and access to past daily challenges across seven games. Local prices may vary by storefront; the app shows Apple’s price before you confirm.
+The US price is **$4.99 as a one-time, non-consumable in-app purchase**, not a subscription. It provides unlimited plays in modes with solo play limits, unlimited hints, and access to past daily challenges across seven games. Local prices may vary by storefront; the app shows Apple’s price before you confirm.
 
 Apple processes payment. Open **Purchase → Restore purchases** using the Apple Account that obtained the unlock to recover eligible ownership. Purchase access depends on verified StoreKit ownership and may be removed following a refund or revocation. Refund requests are handled through Apple.
 
-Offer codes use Apple’s redemption flow. Eligibility and redemption deadlines depend on the offer. Redeeming an eligible full-game code grants the same permanent unlock; a code’s redemption deadline is not a subscription or an expiration of the unlock. Production codes will be available only after the required Apple approvals.
+Offer codes use Apple’s redemption flow. Eligibility and redemption deadlines depend on the offer. Redeeming an eligible full-game code grants the same permanent unlock; a code’s redemption deadline is not a subscription or an expiration of the unlock.
 
 ## Advertising and optional analytics
 

@@ -6,6 +6,8 @@ permalink: /support/
 ---
 # A little help.
 
+Word Menagerie is available now for iPhone. [Download it on the App Store]({{ site.app_store_url }}).
+
 For questions, feedback, or help with Word Menagerie, email [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com).
 
 Include the app version shown at the bottom of Settings and a short description of the issue. Screenshots can help. Please do not send passwords, payment details, or other unnecessary sensitive information.

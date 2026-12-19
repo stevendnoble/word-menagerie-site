@@ -20,13 +20,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{{ share_image }}">
   <link rel="icon" type="image/webp" href="{{ '/assets/word-menagerie/menagerie-icon.webp' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/word-menagerie/style.css' | relative_url }}?v=20261216-1">
+  <link rel="stylesheet" href="{{ '/assets/word-menagerie/style.css' | relative_url }}?v=20261219-1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" aria-label="Word Menagerie home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/word-menagerie/menagerie-icon.webp' | relative_url }}" width="46" height="46" alt=""></a>
-    <nav aria-label="Main navigation"><a href="{{ '/#games' | relative_url }}">The games</a><a href="{{ '/#pricing' | relative_url }}">Free & full</a><a href="{{ '/support/' | relative_url }}">Support</a></nav>
+    <nav aria-label="Main navigation"><a href="{{ '/#games' | relative_url }}">The games</a><a href="{{ '/#pricing' | relative_url }}">Free & full</a><a href="{{ '/support/' | relative_url }}">Support</a><a href="{{ site.app_store_url }}">Download</a></nav>
   </header>
   {% if page.landing %}
     <main id="main">{{ content }}</main>
@@ -35,7 +35,7 @@
   {% endif %}
   <footer class="site-footer wrap">
     <a class="footer-brand" href="{{ '/' | relative_url }}">A little wordplay goes a long way.</a>
-    <nav aria-label="Footer navigation"><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="{{ '/disclosures/' | relative_url }}">Disclosures & Credits</a><a href="{{ '/support/' | relative_url }}">Contact support</a></nav>
+    <nav aria-label="Footer navigation"><a href="{{ site.app_store_url }}">Download on the App Store</a><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="{{ '/disclosures/' | relative_url }}">Disclosures & Credits</a><a href="{{ '/support/' | relative_url }}">Contact support</a></nav>
     <p>Created by <a href="https://stevendnoble.com/">Steven Noble</a>. © {{ site.time | date: '%Y' }} Steven Noble.</p>
   </footer>
 </body>

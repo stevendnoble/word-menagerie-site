@@ -133,21 +133,6 @@
                                                             .pill.secondary{
                                                               background:var(--lavender);
                                                               color:var(--purple)}
-                                                              .soon{
-                                                                display:inline-flex;
-                                                                align-items:center;
-                                                                gap:10px;
-                                                                border:1px solid var(--line);
-                                                                border-radius:100px;
-                                                                padding:14px 20px;
-                                                                font-size:14px;
-                                                                color:var(--muted)}
-                                                                .soon:before{
-                                                                  content:"";
-                                                                  width:7px;
-                                                                  height:7px;
-                                                                  background:var(--green);
-                                                                  border-radius:50%}
                                                                   .hero-note{
                                                                     font-size:12px;
                                                                     color:var(--muted);
@@ -634,15 +619,10 @@
   }
 }
 
-/* Match both hero pills, including when the action row wraps on phones. */
-.hero-actions .soon,
+/* Match both hero actions, including when the row wraps on phones. */
 .hero-actions .pill {
   min-height: 50px;
   padding-block: 14px;
   border: 1px solid transparent;
   line-height: 1.5;
-}
-
-.hero-actions .soon {
-  border-color: var(--line);
 }
