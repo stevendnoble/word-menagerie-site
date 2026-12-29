@@ -8,7 +8,7 @@ permalink: /privacy/
 
 Publisher: Steven Noble
 
-Last updated: December 17, 2026
+Last updated: December 29, 2026
 
 Contact: [wordmenagerie.support@gmail.com](mailto:wordmenagerie.support@gmail.com)
 
@@ -24,9 +24,11 @@ Your device and Apple backup settings may affect whether local app data is inclu
 
 Daily challenge reminders are off by default. If you enable them, the app asks for notification permission and schedules reminders locally at your chosen time. Reminder preferences are stored on your device; this feature does not send a notification token or reminder data to a developer server. You can turn reminders off in Settings.
 
-## Game Center and multiplayer
+## Game Center, multiplayer, and leaderboards
 
 Multiplayer features use Apple Game Center. When you use these features, the app processes Game Center player identifiers, display names, participants, game moves, scores, and match results to operate games and display your history with other players. Opponents can see information associated with your shared games. Some match history and favorite-opponent information is cached on your device.
+
+Starting with version 1.0.2, when you’re signed in to Game Center, Word Menagerie submits eligible scores to Apple, including scores from solo and daily games. The in-app leaderboards show your standing alongside your Game Center friends’ display names, scores, and ranks. The app stores score information on your device to show your latest result while Game Center updates the standings.
 
 Apple operates Game Center and processes information under its own terms and privacy practices. You can manage Game Center through your Apple device settings.
 
